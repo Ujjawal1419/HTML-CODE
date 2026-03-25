@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Datalist</title>
+    <style>
+      fieldset {
+        width: 150px;
+      }
+
+      sup {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="#">
+      <fieldset>
+        <legend align="center">Login Form</legend>
+
+        <label for="input1">
+          Name
+          <input
+            type="text"
+            id="input1"
+            name="username"
+            placeholder="Enter fullname"
+          />
+        </label>
+        <br /><br />
+
+        <label for="input2">
+          Email <sup>*</sup>
+          <input
+            type="email"
+            id="input2"
+            name="emailId"
+            placeholder="xyz@gmail.com"
+            required
+          />
+        </label>
+        <br /><br />
+
+        <label for="input3">
+          passward<sup>*</sup>
+          <input
+            type="password"
+            name="pass"
+            id="input3"
+            placeholder="Atleast 8 charactor "
+            required
+          />
+        </label>
+        <br /><br />
+
+        <label for="input4">
+          State<sup>*</sup>
+          <input
+            type="text"
+            name="user-state"
+            placeholder="Mention your state"
+            id="innput4"
+            list="something"
+          />
+
+
+          <datalist id="something">
+            <option value="Maharashtra"></option>
+            <option value="Madhya Pradesh"></option>
+            <option value="Bihar"></option>
+            <option value="Andra Pradesh"></option>
+            <option value="Arunachal Pradesh"></option>
+            <option value="Uttra Pradesh"></option>
+            <option value="Uttrakhand"></option>
+            <option value="Jharkhand"></option>
+
+          </datalist>
+        </label>
+        <br><br>
+
+        <button type="submit">Login</button>
+        <button type="reset">Cancel</button>
+      </fieldset>
+    </form>
+  </body>
+</html>

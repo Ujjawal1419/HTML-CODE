@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form part-3</title>
+  <style></style>
+   
+    <style>
+      fieldset {
+        width: 150px;
+      }
+
+      sup{
+        color: red;
+        font-size: 10px;
+      }
+
+      textarea {
+        resize: none;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="#">
+      <fieldset style=>
+        <legend align="center">
+          <b>Login Form </b>
+        </legend>
+        
+        <label for="input1">
+            Name 
+        <input
+          type="text"
+          name="username"
+          placeholder="Enter Fullname"
+          autofocus
+          required
+          minlength="2"
+          maxlength="16"
+          id="input1"
+        />
+        </label>
+        <br /><br />
+
+        <label for="input2">
+          Email<sup>*</sup>
+          <input
+            type="email"
+            name="emailid"
+            placeholder="xyz@gmail.com"
+            required
+            autocomplete="off"
+            id="input2"
+          />
+        </label>
+        <br /><br />
+      
+        <label for="input3">
+          passward<sup>*</sup>
+          <input
+            type="password"
+            name="pass"
+            placeholder="atleast 8 charactor"
+            required
+            autocomplete="off"
+            id="input3"
+          />
+        </label>
+        <br /><br />
+
+        <label for="input4">
+          User Feedback<sup>*</sup>
+
+          <textarea
+            name="user-feedback"
+            id="input4"
+            cols="30"
+            rows="10"
+            placeholder="write something..."
+            required
+          ></textarea>
+        </label><br><br>
+
+        <label for="input5">
+            Select your Yop
+
+            <select name="user-yop" id="input5">
+                <option value="" disabled selected>--choose you Yop--</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+                <option value="2022">2022</option>
+            </select>
+            
+            
+        </label><br><br>
+        <button type="submit">Login</button>
+        <button type="reset">Cancel</button>
+      </fieldset>
+    </form>
+  </body>
+</html>

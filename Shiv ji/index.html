@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Happy Maha Shivratri</title>
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        background: radial-gradient(circle at top, #1a1a40, #000);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Segoe UI", sans-serif;
+        overflow: hidden;
+        color: white;
+      }
+
+      .container {
+        text-align: center;
+        z-index: 2;
+      }
+
+      h1 {
+        font-size: 4rem;
+        color: #00ffff;
+        text-shadow:
+          0 0 15px #00ffff,
+          0 0 30px #00cccc;
+        animation: glow 2s infinite alternate;
+      }
+
+      h2 {
+        font-size: 2rem;
+        margin-top: 10px;
+        color: #ffd700;
+      }
+
+      .mantra {
+        margin-top: 20px;
+        font-size: 1.5rem;
+        letter-spacing: 2px;
+        animation: mantraMove 6s linear infinite;
+      }
+
+      .trishul {
+        font-size: 5rem;
+        margin-top: 20px;
+        animation: rotate 6s linear infinite;
+      }
+
+      .damru {
+        font-size: 3.5rem;
+        margin-top: 10px;
+        animation: shake 1s infinite;
+      }
+
+      @keyframes glow {
+        from {
+          text-shadow: 0 0 10px #00ffff;
+        }
+        to {
+          text-shadow:
+            0 0 40px #00ffff,
+            0 0 80px #00cccc;
+        }
+      }
+
+      @keyframes rotate {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @keyframes shake {
+        0% {
+          transform: rotate(0deg);
+        }
+        25% {
+          transform: rotate(10deg);
+        }
+        50% {
+          transform: rotate(0deg);
+        }
+        75% {
+          transform: rotate(-10deg);
+        }
+        100% {
+          transform: rotate(0deg);
+        }
+      }
+
+      @keyframes mantraMove {
+        0% {
+          letter-spacing: 2px;
+        }
+        50% {
+          letter-spacing: 6px;
+        }
+        100% {
+          letter-spacing: 2px;
+        }
+      }
+
+      /* Flower animation */
+      .flower {
+        position: absolute;
+        top: -50px;
+        font-size: 1.5rem;
+        animation: fall linear infinite;
+        opacity: 0.8;
+      }
+
+      @keyframes fall {
+        from {
+          transform: translateY(0);
+        }
+        to {
+          transform: translateY(110vh);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Happy Maha Shivratri</h1>
+      <h2>🔱 Har Har Mahadev 🔱</h2>
+
+      <div class="mantra">ॐ नमः शिवाय</div>
+      <div class="trishul">🔱🔱</div>
+      <div class="damru">🪘</div>
+      <div class="damru">🪘🪘🪘</div>
+      <div class="damru">🪘</div>
+    </div>
+
+    <script>
+      // Flower rain effect
+      const flowers = ["🌸", "🌺", "🌼", "🌹"];
+
+      function createFlower() {
+        const flower = document.createElement("div");
+        flower.className = "flower";
+        flower.innerText = flowers[Math.floor(Math.random() * flowers.length)];
+
+        flower.style.left = Math.random() * window.innerWidth + "px";
+        flower.style.animationDuration = 3 + Math.random() * 5 + "s";
+
+        document.body.appendChild(flower);
+
+        setTimeout(() => {
+          flower.remove();
+        }, 8000);
+      }
+
+      setInterval(createFlower, 300);
+    </script>
+  </body>
+</html>
